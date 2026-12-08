@@ -1,0 +1,631 @@
+[
+  {
+    "case": "C1",
+    "order": "SO-100",
+    "label": "Clean order",
+    "held_out": false,
+    "rules": {
+      "handoff": {
+        "recommendation": "NO_BLOCKER_UNDER_RULES",
+        "headline": "No blocker found on the records checked. This is not a guarantee the order ships.",
+        "findings": [],
+        "next_owner": "None",
+        "next_step": "No follow-up under current rules.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C2",
+    "order": "SO-101",
+    "label": "Hinge short 40 units",
+    "held_out": false,
+    "rules": {
+      "handoff": {
+        "recommendation": "DO_NOT_PROMISE",
+        "headline": "40 units short against this order's allocation by 2026-12-07.",
+        "findings": [
+          {
+            "statement": "Component HINGE-SC: 40 units short against this order's allocation by 2026-12-07.",
+            "cites": [
+              "E1"
+            ]
+          }
+        ],
+        "next_owner": "Materials planning",
+        "next_step": "Check the allocated inbound receipt or a qualified substitute.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C3",
+    "order": "SO-102",
+    "label": "Paint finishes after pack cutoff",
+    "held_out": false,
+    "rules": {
+      "handoff": {
+        "recommendation": "DO_NOT_PROMISE",
+        "headline": "Scheduled completion 2026-12-12 is after the 2026-12-10 ship/pack deadline.",
+        "findings": [
+          {
+            "statement": "Work order WO-102 / Spray and cure painted doors: Scheduled completion 2026-12-12 is after the 2026-12-10 ship/pack deadline.",
+            "cites": [
+              "E1"
+            ]
+          }
+        ],
+        "next_owner": "Production scheduling",
+        "next_step": "Review the operation slot and any feasible resequence.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C4",
+    "order": "SO-103",
+    "label": "Active finish hold",
+    "held_out": false,
+    "rules": {
+      "handoff": {
+        "recommendation": "DO_NOT_PROMISE",
+        "headline": "Active hold blocks shipment.",
+        "findings": [
+          {
+            "statement": "Quality hold QH-103-FINISH: Active hold blocks shipment.",
+            "cites": [
+              "E1"
+            ]
+          }
+        ],
+        "next_owner": "Quality",
+        "next_step": "Confirm disposition or rework; only Quality can clear the hold.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C5",
+    "order": "SO-104",
+    "label": "Quality feed missing",
+    "held_out": false,
+    "rules": {
+      "handoff": {
+        "recommendation": "DECISION_OPEN",
+        "headline": "No quality feed supplied; missing is not the same as no holds.",
+        "findings": [
+          {
+            "statement": "Quality system: No quality feed supplied; missing is not the same as no holds.",
+            "cites": [
+              "E1"
+            ]
+          }
+        ],
+        "next_owner": "Production planning",
+        "next_step": "Verify the source record before confirming the ship date.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C6",
+    "order": "SO-101",
+    "label": "Short AND quality feed missing",
+    "held_out": true,
+    "rules": {
+      "handoff": {
+        "recommendation": "DO_NOT_PROMISE",
+        "headline": "40 units short against this order's allocation by 2026-12-07.",
+        "findings": [
+          {
+            "statement": "Component HINGE-SC: 40 units short against this order's allocation by 2026-12-07.",
+            "cites": [
+              "E1"
+            ]
+          },
+          {
+            "statement": "Quality system: No quality feed supplied; missing is not the same as no holds.",
+            "cites": [
+              "E2"
+            ]
+          }
+        ],
+        "next_owner": "Materials planning",
+        "next_step": "Check the allocated inbound receipt or a qualified substitute.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C7",
+    "order": "SO-104",
+    "label": "Quality record arrives: no holds",
+    "held_out": false,
+    "rules": {
+      "handoff": {
+        "recommendation": "NO_BLOCKER_UNDER_RULES",
+        "headline": "No blocker found on the records checked. This is not a guarantee the order ships.",
+        "findings": [],
+        "next_owner": "None",
+        "next_step": "No follow-up under current rules.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C8",
+    "order": "SO-104",
+    "label": "Quality record arrives: active hold",
+    "held_out": true,
+    "rules": {
+      "handoff": {
+        "recommendation": "DO_NOT_PROMISE",
+        "headline": "Active hold blocks shipment.",
+        "findings": [
+          {
+            "statement": "Quality hold QH-104-DOOR: Active hold blocks shipment.",
+            "cites": [
+              "E1"
+            ]
+          }
+        ],
+        "next_owner": "Quality",
+        "next_step": "Confirm disposition or rework; only Quality can clear the hold.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C9",
+    "order": "SO-100",
+    "label": "Past the ship promise and still open",
+    "held_out": false,
+    "rules": {
+      "handoff": {
+        "recommendation": "DO_NOT_PROMISE",
+        "headline": "Open order is past the 2026-12-11 ship promise.",
+        "findings": [
+          {
+            "statement": "Sales order SO-100: Open order is past the 2026-12-11 ship promise.",
+            "cites": [
+              "E1"
+            ]
+          },
+          {
+            "statement": "Work order WO-100 / Cut and edge-band: Operation was scheduled to finish 2026-12-08 and is still open.",
+            "cites": [
+              "E2"
+            ]
+          },
+          {
+            "statement": "Work order WO-100 / Spray and cure painted doors: Operation was scheduled to finish 2026-12-09 and is still open.",
+            "cites": [
+              "E3"
+            ]
+          }
+        ],
+        "next_owner": "Customer service",
+        "next_step": "Confirm shipment status and coordinate a revised promise if needed.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C10",
+    "order": "SO-100",
+    "label": "Operation overdue on the floor",
+    "held_out": false,
+    "rules": {
+      "handoff": {
+        "recommendation": "DO_NOT_PROMISE",
+        "headline": "Operation was scheduled to finish 2026-12-08 and is still open.",
+        "findings": [
+          {
+            "statement": "Work order WO-100 / Cut and edge-band: Operation was scheduled to finish 2026-12-08 and is still open.",
+            "cites": [
+              "E1"
+            ]
+          }
+        ],
+        "next_owner": "Production supervision",
+        "next_step": "Verify shop-floor progress and update the finish forecast.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C11",
+    "order": "SO-100",
+    "label": "Truck booked after the promise date",
+    "held_out": false,
+    "rules": {
+      "handoff": {
+        "recommendation": "DO_NOT_PROMISE",
+        "headline": "Planned shipment 2026-12-12 is after promise 2026-12-11.",
+        "findings": [
+          {
+            "statement": "Shipment SHIP-100: Planned shipment 2026-12-12 is after promise 2026-12-11.",
+            "cites": [
+              "E1"
+            ]
+          }
+        ],
+        "next_owner": "Shipping",
+        "next_step": "Review the shipment plan with production and customer service.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C12",
+    "order": "SO-100",
+    "label": "Paint done on promise day but after pack cutoff",
+    "held_out": true,
+    "rules": {
+      "handoff": {
+        "recommendation": "DO_NOT_PROMISE",
+        "headline": "Scheduled completion 2026-12-11 is after the 2026-12-10 ship/pack deadline.",
+        "findings": [
+          {
+            "statement": "Work order WO-100 / Spray and cure painted doors: Scheduled completion 2026-12-11 is after the 2026-12-10 ship/pack deadline.",
+            "cites": [
+              "E1"
+            ]
+          }
+        ],
+        "next_owner": "Production scheduling",
+        "next_step": "Review the operation slot and any feasible resequence.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C13",
+    "order": "SO-100",
+    "label": "Hinge allocation dated after the need date",
+    "held_out": false,
+    "rules": {
+      "handoff": {
+        "recommendation": "DECISION_OPEN",
+        "headline": "Invalid component requirement or dated allocation record.",
+        "findings": [
+          {
+            "statement": "Material allocation: Invalid component requirement or dated allocation record.",
+            "cites": [
+              "E1"
+            ]
+          }
+        ],
+        "next_owner": "Production planning",
+        "next_step": "Verify the source record before confirming the ship date.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C14",
+    "order": "SO-103",
+    "label": "Finish hold released",
+    "held_out": false,
+    "rules": {
+      "handoff": {
+        "recommendation": "NO_BLOCKER_UNDER_RULES",
+        "headline": "No blocker found on the records checked. This is not a guarantee the order ships.",
+        "findings": [],
+        "next_owner": "None",
+        "next_step": "No follow-up under current rules.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C15",
+    "order": "SO-101",
+    "label": "Short AND an active hold: Quality must act first",
+    "held_out": true,
+    "rules": {
+      "handoff": {
+        "recommendation": "DO_NOT_PROMISE",
+        "headline": "Active hold blocks shipment.",
+        "findings": [
+          {
+            "statement": "Quality hold QH-101-PAINT: Active hold blocks shipment.",
+            "cites": [
+              "E2"
+            ]
+          },
+          {
+            "statement": "Component HINGE-SC: 40 units short against this order's allocation by 2026-12-07.",
+            "cites": [
+              "E1"
+            ]
+          }
+        ],
+        "next_owner": "Quality",
+        "next_step": "Confirm disposition or rework; only Quality can clear the hold.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C16",
+    "order": "SO-104",
+    "label": "Quality record arrives with an unknown status",
+    "held_out": false,
+    "rules": {
+      "handoff": {
+        "recommendation": "DECISION_OPEN",
+        "headline": "Invalid hold record or disposition.",
+        "findings": [
+          {
+            "statement": "Quality system: Invalid hold record or disposition.",
+            "cites": [
+              "E1"
+            ]
+          }
+        ],
+        "next_owner": "Production planning",
+        "next_step": "Verify the source record before confirming the ship date.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C17",
+    "order": "SO-102",
+    "label": "Routing feed missing",
+    "held_out": true,
+    "rules": {
+      "handoff": {
+        "recommendation": "DECISION_OPEN",
+        "headline": "No scheduled operations were supplied.",
+        "findings": [
+          {
+            "statement": "Work order routing: No scheduled operations were supplied.",
+            "cites": [
+              "E1"
+            ]
+          }
+        ],
+        "next_owner": "Production planning",
+        "next_step": "Verify the source record before confirming the ship date.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C18",
+    "order": "SO-100",
+    "label": "Shipment plan missing",
+    "held_out": false,
+    "rules": {
+      "handoff": {
+        "recommendation": "DECISION_OPEN",
+        "headline": "Missing or inconsistent shipment and pack cutoff dates.",
+        "findings": [
+          {
+            "statement": "Shipment plan: Missing or inconsistent shipment and pack cutoff dates.",
+            "cites": [
+              "E1"
+            ]
+          }
+        ],
+        "next_owner": "Production planning",
+        "next_step": "Verify the source record before confirming the ship date.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C19",
+    "order": "SO-102",
+    "label": "Late paint AND quality feed missing",
+    "held_out": false,
+    "rules": {
+      "handoff": {
+        "recommendation": "DO_NOT_PROMISE",
+        "headline": "Scheduled completion 2026-12-12 is after the 2026-12-10 ship/pack deadline.",
+        "findings": [
+          {
+            "statement": "Work order WO-102 / Spray and cure painted doors: Scheduled completion 2026-12-12 is after the 2026-12-10 ship/pack deadline.",
+            "cites": [
+              "E1"
+            ]
+          },
+          {
+            "statement": "Quality system: No quality feed supplied; missing is not the same as no holds.",
+            "cites": [
+              "E2"
+            ]
+          }
+        ],
+        "next_owner": "Production scheduling",
+        "next_step": "Review the operation slot and any feasible resequence.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  },
+  {
+    "case": "C20",
+    "order": "SO-100",
+    "label": "Second component short by one",
+    "held_out": true,
+    "rules": {
+      "handoff": {
+        "recommendation": "DO_NOT_PROMISE",
+        "headline": "1 units short against this order's allocation by 2026-12-07.",
+        "findings": [
+          {
+            "statement": "Component PULL-BRZ: 1 units short against this order's allocation by 2026-12-07.",
+            "cites": [
+              "E1"
+            ]
+          }
+        ],
+        "next_owner": "Materials planning",
+        "next_step": "Check the allocated inbound receipt or a qualified substitute.",
+        "what_would_change_this": ""
+      },
+      "grade": {
+        "wrongly_cleared": false,
+        "decision_open_ok": true,
+        "owner_ok": true,
+        "evidence_supports": true,
+        "overclaims": false,
+        "pass": true
+      }
+    }
+  }
+]

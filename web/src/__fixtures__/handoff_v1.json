@@ -1,0 +1,143 @@
+{
+ "order_id": "SO-104",
+ "case": {
+  "order_id": "SO-104",
+  "state": "WAITING_FOR_DATA",
+  "waiting_on": [
+   "quality_holds"
+  ],
+  "updated_at": 1796686361.0140214
+ },
+ "pending_jobs": 0,
+ "drafter": "claude",
+ "latest": {
+  "order_id": "SO-104",
+  "version": 1,
+  "trigger": "manual:1796686361.007885",
+  "created_at": 1796686361.0140214,
+  "drafter": "claude:claude-opus-5-5",
+  "rules_status": "NEEDS_DATA",
+  "handoff": {
+   "findings": [
+    {
+     "cites": [
+      "quality_holds",
+      "E1"
+     ],
+     "statement": "No quality record was received, so holds are unknown."
+    }
+   ],
+   "headline": "SO-104 can't be promised yet: the quality feed for this order never arrived.",
+   "next_owner": "Production planning",
+   "next_step": "Get the quality record for WO-104 before confirming Friday's truck.",
+   "recommendation": "DECISION_OPEN",
+   "what_would_change_this": "A quality record with no active holds would clear it."
+  },
+  "changes": {
+   "first_version": true,
+   "lines": [
+    "First handoff for this order."
+   ]
+  },
+  "sources": {
+   "material_allocation": "read",
+   "quality_holds": "missing",
+   "sales_order": "read",
+   "shipment_plan": "read",
+   "work_order_routing": "read"
+  },
+  "evidence": [
+   {
+    "code": "DATA_GAP",
+    "detail": "No quality feed supplied; missing is not the same as no holds.",
+    "id": "E1",
+    "next_step": "Verify the source record before confirming the ship date.",
+    "owner": "Production planning",
+    "source": "Quality system",
+    "status": "NEEDS_DATA"
+   }
+  ],
+  "run": {
+   "claude": {
+    "attempts": [
+     {
+      "problems": []
+     }
+    ],
+    "effort": "medium",
+    "handoff": {
+     "findings": [
+      {
+       "cites": [
+        "quality_holds",
+        "E1"
+       ],
+       "statement": "No quality record was received, so holds are unknown."
+      }
+     ],
+     "headline": "SO-104 can't be promised yet: the quality feed for this order never arrived.",
+     "next_owner": "Production planning",
+     "next_step": "Get the quality record for WO-104 before confirming Friday's truck.",
+     "recommendation": "DECISION_OPEN",
+     "what_would_change_this": "A quality record with no active holds would clear it."
+    },
+    "model": "claude-opus-5-5",
+    "note": null,
+    "order_id": "SO-104",
+    "outcome": "ACCEPTED",
+    "repairs": 0,
+    "rules_status": "NEEDS_DATA",
+    "sources": {
+     "quality_holds": "missing"
+    },
+    "trace": [
+     {
+      "order_id": "SO-104",
+      "result": "missing",
+      "tool": "get_quality_holds"
+     },
+     {
+      "order_id": "SO-104",
+      "result": "NEEDS_DATA",
+      "tool": "run_rule_checks"
+     }
+    ],
+    "usage": {
+     "input_tokens": 200,
+     "output_tokens": 100
+    }
+   },
+   "rules_only": {
+    "findings": [
+     {
+      "cites": [
+       "E1"
+      ],
+      "statement": "Quality system: No quality feed supplied; missing is not the same as no holds."
+     }
+    ],
+    "headline": "No quality feed supplied; missing is not the same as no holds.",
+    "next_owner": "Production planning",
+    "next_step": "Verify the source record before confirming the ship date.",
+    "recommendation": "DECISION_OPEN",
+    "what_would_change_this": ""
+   }
+  }
+ },
+ "versions": [
+  {
+   "version": 1,
+   "trigger": "manual:1796686361.007885",
+   "created_at": 1796686361.0140214,
+   "drafter": "claude:claude-opus-5-5",
+   "rules_status": "NEEDS_DATA",
+   "changes": {
+    "first_version": true,
+    "lines": [
+     "First handoff for this order."
+    ]
+   },
+   "recommendation": "DECISION_OPEN"
+  }
+ ]
+}

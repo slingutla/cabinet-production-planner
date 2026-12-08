@@ -1,0 +1,184 @@
+{
+  "as_of": "2026-12-04",
+  "orders": {
+    "SO-100": {
+      "order": {
+        "status": "OPEN",
+        "promise_ship": "2026-12-11"
+      },
+      "shipment": {
+        "id": "SHIP-100",
+        "pack_by": "2026-12-10",
+        "planned_ship": "2026-12-11"
+      },
+      "materials": [
+        {
+          "id": "HINGE-SC",
+          "need_by": "2026-12-07",
+          "allocation_as_of_need_by": "2026-12-07",
+          "qty_allocated_by_need_by": 120,
+          "qty_required": 120
+        }
+      ],
+      "operations": [
+        {
+          "work_order": "WO-100",
+          "operation": "Cut and edge-band",
+          "planned_finish": "2026-12-08",
+          "status": "OPEN"
+        },
+        {
+          "work_order": "WO-100",
+          "operation": "Spray and cure painted doors",
+          "planned_finish": "2026-12-09",
+          "status": "OPEN"
+        }
+      ],
+      "holds": []
+    },
+    "SO-101": {
+      "order": {
+        "status": "OPEN",
+        "promise_ship": "2026-12-11"
+      },
+      "shipment": {
+        "id": "SHIP-101",
+        "pack_by": "2026-12-10",
+        "planned_ship": "2026-12-11"
+      },
+      "materials": [
+        {
+          "id": "HINGE-SC",
+          "need_by": "2026-12-07",
+          "allocation_as_of_need_by": "2026-12-07",
+          "qty_allocated_by_need_by": 80,
+          "qty_required": 120
+        }
+      ],
+      "operations": [
+        {
+          "work_order": "WO-101",
+          "operation": "Cut and edge-band",
+          "planned_finish": "2026-12-08",
+          "status": "OPEN"
+        },
+        {
+          "work_order": "WO-101",
+          "operation": "Spray and cure painted doors",
+          "planned_finish": "2026-12-09",
+          "status": "OPEN"
+        }
+      ],
+      "holds": []
+    },
+    "SO-102": {
+      "order": {
+        "status": "OPEN",
+        "promise_ship": "2026-12-11"
+      },
+      "shipment": {
+        "id": "SHIP-102",
+        "pack_by": "2026-12-10",
+        "planned_ship": "2026-12-11"
+      },
+      "materials": [
+        {
+          "id": "HINGE-SC",
+          "need_by": "2026-12-07",
+          "allocation_as_of_need_by": "2026-12-07",
+          "qty_allocated_by_need_by": 120,
+          "qty_required": 120
+        }
+      ],
+      "operations": [
+        {
+          "work_order": "WO-102",
+          "operation": "Cut and edge-band",
+          "planned_finish": "2026-12-08",
+          "status": "OPEN"
+        },
+        {
+          "work_order": "WO-102",
+          "operation": "Spray and cure painted doors",
+          "planned_finish": "2026-12-12",
+          "status": "OPEN"
+        }
+      ],
+      "holds": []
+    },
+    "SO-103": {
+      "order": {
+        "status": "OPEN",
+        "promise_ship": "2026-12-11"
+      },
+      "shipment": {
+        "id": "SHIP-103",
+        "pack_by": "2026-12-10",
+        "planned_ship": "2026-12-11"
+      },
+      "materials": [
+        {
+          "id": "HINGE-SC",
+          "need_by": "2026-12-07",
+          "allocation_as_of_need_by": "2026-12-07",
+          "qty_allocated_by_need_by": 120,
+          "qty_required": 120
+        }
+      ],
+      "operations": [
+        {
+          "work_order": "WO-103",
+          "operation": "Cut and edge-band",
+          "planned_finish": "2026-12-08",
+          "status": "OPEN"
+        },
+        {
+          "work_order": "WO-103",
+          "operation": "Spray and cure painted doors",
+          "planned_finish": "2026-12-09",
+          "status": "OPEN"
+        }
+      ],
+      "holds": [
+        {
+          "id": "QH-103-FINISH",
+          "status": "ACTIVE"
+        }
+      ]
+    },
+    "SO-104": {
+      "order": {
+        "status": "OPEN",
+        "promise_ship": "2026-12-11"
+      },
+      "shipment": {
+        "id": "SHIP-104",
+        "pack_by": "2026-12-10",
+        "planned_ship": "2026-12-11"
+      },
+      "materials": [
+        {
+          "id": "HINGE-SC",
+          "need_by": "2026-12-07",
+          "allocation_as_of_need_by": "2026-12-07",
+          "qty_allocated_by_need_by": 120,
+          "qty_required": 120
+        }
+      ],
+      "operations": [
+        {
+          "work_order": "WO-104",
+          "operation": "Cut and edge-band",
+          "planned_finish": "2026-12-08",
+          "status": "OPEN"
+        },
+        {
+          "work_order": "WO-104",
+          "operation": "Spray and cure painted doors",
+          "planned_finish": "2026-12-09",
+          "status": "OPEN"
+        }
+      ]
+    }
+  }
+}

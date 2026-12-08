@@ -1,0 +1,127 @@
+{
+ "status": "duplicate",
+ "event_id": "QE-SO-104-hold",
+ "note": "This update was already received; no new handoff was drafted.",
+ "history": {
+  "order_id": "SO-104",
+  "case": {
+   "order_id": "SO-104",
+   "state": "OPEN",
+   "waiting_on": [],
+   "updated_at": 1796686361.027556
+  },
+  "pending_jobs": 0,
+  "drafter": "rules",
+  "latest": {
+   "order_id": "SO-104",
+   "version": 2,
+   "trigger": "update:QE-SO-104-hold",
+   "created_at": 1796686361.027556,
+   "drafter": "rules",
+   "rules_status": "AT_RISK",
+   "handoff": {
+    "findings": [
+     {
+      "cites": [
+       "E1"
+      ],
+      "statement": "Quality hold QH-104-DOOR: Active hold blocks shipment."
+     }
+    ],
+    "headline": "Active hold blocks shipment.",
+    "next_owner": "Quality",
+    "next_step": "Confirm disposition or rework; only Quality can clear the hold.",
+    "recommendation": "DO_NOT_PROMISE",
+    "what_would_change_this": ""
+   },
+   "changes": {
+    "decision_changed": true,
+    "first_version": false,
+    "lines": [
+     "Quality holds update received (event QE-SO-104-hold).",
+     "Rule result: Needs data \u2192 At risk.",
+     "Recommendation: Decision open \u2192 Do not promise.",
+     "Next owner: Production planning \u2192 Quality.",
+     "Quality holds: missing \u2192 read.",
+     "Resolved: Quality system: No quality feed supplied; missing is not the same as no holds.",
+     "New: Quality hold QH-104-DOOR: Active hold blocks shipment."
+    ],
+    "owner_changed": true
+   },
+   "sources": {
+    "material_allocation": "read",
+    "quality_holds": "read",
+    "sales_order": "read",
+    "shipment_plan": "read",
+    "work_order_routing": "read"
+   },
+   "evidence": [
+    {
+     "code": "QUALITY_HOLD",
+     "detail": "Active hold blocks shipment.",
+     "id": "E1",
+     "next_step": "Confirm disposition or rework; only Quality can clear the hold.",
+     "owner": "Quality",
+     "source": "Quality hold QH-104-DOOR",
+     "status": "AT_RISK"
+    }
+   ],
+   "run": {
+    "claude": null,
+    "rules_only": {
+     "findings": [
+      {
+       "cites": [
+        "E1"
+       ],
+       "statement": "Quality hold QH-104-DOOR: Active hold blocks shipment."
+      }
+     ],
+     "headline": "Active hold blocks shipment.",
+     "next_owner": "Quality",
+     "next_step": "Confirm disposition or rework; only Quality can clear the hold.",
+     "recommendation": "DO_NOT_PROMISE",
+     "what_would_change_this": ""
+    }
+   }
+  },
+  "versions": [
+   {
+    "version": 1,
+    "trigger": "manual:1796686361.007885",
+    "created_at": 1796686361.0140214,
+    "drafter": "claude:claude-opus-5-5",
+    "rules_status": "NEEDS_DATA",
+    "changes": {
+     "first_version": true,
+     "lines": [
+      "First handoff for this order."
+     ]
+    },
+    "recommendation": "DECISION_OPEN"
+   },
+   {
+    "version": 2,
+    "trigger": "update:QE-SO-104-hold",
+    "created_at": 1796686361.027556,
+    "drafter": "rules",
+    "rules_status": "AT_RISK",
+    "changes": {
+     "decision_changed": true,
+     "first_version": false,
+     "lines": [
+      "Quality holds update received (event QE-SO-104-hold).",
+      "Rule result: Needs data \u2192 At risk.",
+      "Recommendation: Decision open \u2192 Do not promise.",
+      "Next owner: Production planning \u2192 Quality.",
+      "Quality holds: missing \u2192 read.",
+      "Resolved: Quality system: No quality feed supplied; missing is not the same as no holds.",
+      "New: Quality hold QH-104-DOOR: Active hold blocks shipment."
+     ],
+     "owner_changed": true
+    },
+    "recommendation": "DO_NOT_PROMISE"
+   }
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "as_of": "2026-12-04",
+ "orders": [
+  {
+   "order_id": "SO-101",
+   "status": "AT_RISK",
+   "label": "At risk",
+   "decision": "Do not promise shipment",
+   "promise_ship": "2026-12-11",
+   "planned_ship": "2026-12-11",
+   "pack_by": "2026-12-10",
+   "days_to_pack": 6,
+   "next_owner": "Materials planning",
+   "next_step": "Check the allocated inbound receipt or a qualified substitute.",
+   "blocker": {
+    "id": "E1",
+    "code": "MATERIAL_SHORT",
+    "title": "Component short for this order",
+    "detail": "40 units short against this order's allocation by 2026-12-07.",
+    "source": "Component HINGE-SC"
+   },
+   "evidence_count": 1,
+   "missing_sources": []
+  },
+  {
+   "order_id": "SO-102",
+   "status": "AT_RISK",
+   "label": "At risk",
+   "decision": "Do not promise shipment",
+   "promise_ship": "2026-12-11",
+   "planned_ship": "2026-12-11",
+   "pack_by": "2026-12-10",
+   "days_to_pack": 6,
+   "next_owner": "Production scheduling",
+   "next_step": "Review the operation slot and any feasible resequence.",
+   "blocker": {
+    "id": "E1",
+    "code": "OPERATION_LATE",
+    "title": "Operation finishes after the pack cutoff",
+    "detail": "Scheduled completion 2026-12-12 is after the 2026-12-10 ship/pack deadline.",
+    "source": "Work order WO-102 / Spray and cure painted doors"
+   },
+   "evidence_count": 1,
+   "missing_sources": []
+  },
+  {
+   "order_id": "SO-103",
+   "status": "AT_RISK",
+   "label": "At risk",
+   "decision": "Do not promise shipment",
+   "promise_ship": "2026-12-11",
+   "planned_ship": "2026-12-11",
+   "pack_by": "2026-12-10",
+   "days_to_pack": 6,
+   "next_owner": "Quality",
+   "next_step": "Confirm disposition or rework; only Quality can clear the hold.",
+   "blocker": {
+    "id": "E1",
+    "code": "QUALITY_HOLD",
+    "title": "Active quality hold",
+    "detail": "Active hold blocks shipment.",
+    "source": "Quality hold QH-103-FINISH"
+   },
+   "evidence_count": 1,
+   "missing_sources": []
+  },
+  {
+   "order_id": "SO-104",
+   "status": "NEEDS_DATA",
+   "label": "Needs data",
+   "decision": "Decision open: evidence missing",
+   "promise_ship": "2026-12-11",
+   "planned_ship": "2026-12-11",
+   "pack_by": "2026-12-10",
+   "days_to_pack": 6,
+   "next_owner": "Production planning",
+   "next_step": "Verify the source record before confirming the ship date.",
+   "blocker": {
+    "id": "E1",
+    "code": "DATA_GAP",
+    "title": "Missing data: Quality system",
+    "detail": "No quality feed supplied; missing is not the same as no holds.",
+    "source": "Quality system"
+   },
+   "evidence_count": 1,
+   "missing_sources": [
+    "Quality holds"
+   ]
+  },
+  {
+   "order_id": "SO-100",
+   "status": "NO_FLAG",
+   "label": "No flag",
+   "decision": "No blocker found under current rules",
+   "promise_ship": "2026-12-11",
+   "planned_ship": "2026-12-11",
+   "pack_by": "2026-12-10",
+   "days_to_pack": 6,
+   "next_owner": null,
+   "next_step": null,
+   "blocker": null,
+   "evidence_count": 0,
+   "missing_sources": []
+  }
+ ]
+}

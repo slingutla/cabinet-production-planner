@@ -1,0 +1,9 @@
+.env
+.env.*
+.venv/
+data/
+**/__pycache__/
+.pytest_cache/
+web/node_modules/
+web/dist/
+compare_results.*
